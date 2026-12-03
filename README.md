@@ -1,1 +1,1 @@
-# GenAi-Skills-Project
+# GenAi-Skills-Assignments
